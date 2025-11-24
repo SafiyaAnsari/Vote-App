@@ -1,0 +1,10 @@
+frontend/node_modules/
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/.env.development
+backend/.env.production
+
+# optional
+*.log
+.DS_Store
